@@ -13,20 +13,14 @@ This rule defines a pattern that looks for the existence of a Message object wit
 
 <h2>The Left Hand Side</h2>
 The most important part of this example is the content of the Array parameter, which represents the left hand side of the rule. Each Array begins with a class type, and is followed by an optional handle for the object (so that it can be referenced in the block). Next, the Array contains any number of conditions that must be true in order for the pattern to match. The example above contains only one condition:
-<pre>
-method.status == :HELLO
-</pre>
+<pre>method.status == :HELLO</pre>
 The method keyword is used to identify that we are checking the value of the status method. However, this is the explicit form. The condition above could be shortened to:
-<pre>
-m.status == :HELLO
-</pre>
+<pre>m.status == :HELLO</pre>
 There are several shortcuts like this one in Ruleby. The reason for having both the long and short versions is give the developer the ability to make the condition more human readable.
 
 <h2>Bindings</h2>
 In the example above, we could have bound our status value to a variable name. To do this we create a Hash with our condition as the key, and the variable name as the value:
-<pre>
-{ m.status == :HELLO => :s }
-</pre>
+<pre>{ m.status == :HELLO => :s }</pre>
 This allows the :s variable to be referenced later on in the rule.
 
 <h2>Conditions</h2>
@@ -44,17 +38,11 @@ The @not==@ operator is necessary because overriding the @!=@ operator in Ruby i
 The only requirement is that the block must evaluate to true or false.  The @condition@ method is really just an alias for the ‘lambda’ method in Kernel.  But the developer can shorten this to just the @c@ method if desired (this is demonstrated below).
 
 We can also reference a bound variable:
-<pre>
-m.status == binding(:some_var)
-</pre>
+<pre>m.status == binding(:some_var)</pre>
 In this example, we use the binding method to reference the variable we bound to the @:name@ symbol.  The short hand version of this is:
-<pre>
-m.status == b(:some_var)
-</pre>
+<pre>m.status == b(:some_var)</pre>
 Or we can do both:
-<pre>
-m.status( :some_var, &c{ |s,v| v == s + 'my_suffix' } )
-</pre>
+<pre>m.status( :some_var, &c{ |s,v| v == s + 'my_suffix' } )</pre>
 =The Right Hand Side=
 The block parameter to the rule method is less complicated that the left hand side.  It is simply a block of Ruby code that will be executed each time the rule is matched.  This block has two parameters:
 # engine – a handle to the Engine object (used for asserting and retracting facts)
@@ -64,9 +52,7 @@ Of course, these parameters can be named whatever the developer desires to call 
 
 <h2>Rule Attributes</h2>
 The @Hash@ that contains the rule attributes typically looks something like the following  example:
-<pre>
-{ :priority => 5 }
-</pre>
+<pre>{ :priority => 5 }</pre>
 At this time, the only rule attribute that Ruleby supports is @:priority@ (a.k.a. 'salience').
 
 Rule with larger priority number runs first.
