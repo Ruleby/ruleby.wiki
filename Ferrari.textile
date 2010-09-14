@@ -12,7 +12,7 @@ end
 </pre>
 This rule defines a pattern that looks for the existence of a @Message@ object with a status property that is equal to @:HELLO@. The block parameter will be executed for each object that this pattern matches.
 
-=The Left Hand Side=
+<h2>The Left Hand Side</h2>
 The most important part of this example is the content of the @Array@ parameter, which represents the left hand side of the rule. Each @Array@ begins with a class type, and is followed by an optional handle for the object (so that it can be referenced in the block). Next, the @Array@ contains any number of conditions that must be true in order for the pattern to match. The example above contains only one condition:
 <pre>
 method.status == :HELLO
@@ -23,14 +23,14 @@ m.status == :HELLO
 </pre>
 There are several shortcuts like this one in Ruleby.  The reason for having both the long and short versions is give the developer the ability to make the condition more human readable.
 
-==Bindings==
+<h3>Bindings</h3>
 In the example above, we could have bound our @status@ value to a variable name.  To do this we create a Hash with our condition as the key, and the variable name as the value:
 <pre>
 { m.status == :HELLO => :s }
 </pre>
 This allows the @:s@ variable to be referenced later on in the rule.
 
-==Conditions==
+<h3>Conditions</h3>
 There are a number of ways to write conditions in Ferrari.  The example above is the simplest as it uses the @==@ operator.  Ferrari supports the following operators:
 * @==@ and @not==@
 * @<@ and @<=@
@@ -61,19 +61,19 @@ The block parameter to the rule method is less complicated that the left hand si
 
 Of course, these parameters can be named whatever the developer desires to call them.
 
-=Rule Attributes=
+<h2>Rule Attributes</h2>
 The @Hash@ that contains the rule attributes typically looks something like the following  example:
 <pre>
 { :priority => 5 }
 </pre>
 At this time, the only rule attribute that Ruleby supports is @:priority@ (a.k.a. 'salience').
 
-=Quantifiers=
+<h2>Quantifiers</h2>
 The class value in the Array (left hand side parameter) can optionally be preceded by a quantifier.  Valid quantifiers are as follows:
 
-* :~ 
-* :not
-* :exists
+<li>:~ 
+<li>:not
+<li>:exists
 
 The @:~@ and @:not@ quantifiers are semantically the same.  They are "existential quantifiers":http://en.wikipedia.org/wiki/Existential_quantification that check for the non existence of a fact in working memory.
 
