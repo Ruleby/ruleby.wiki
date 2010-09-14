@@ -3,9 +3,6 @@ All rules in Ruleby are created using the 'rule' method.  This method is dynamic
 The three syntaxes are:
 * [[Ferrari]] (Array based)
 * [[Le Tigre]] (String based) DEPRECATED
-* [[Blue Steel]] (Block based) DEPRECATED
-* [[YAML based]] DEPRECATED
-
 
 It is important to note that most rule engines do not consider their interface to be a DSL.  Instead, they are usually referred to as Production Languages or Rule Languages. The Ruleby language has been dubbed a DSL because most Rubyists are familiar with the concept.
 
