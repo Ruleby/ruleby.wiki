@@ -1,4 +1,4 @@
-*Miss Manners*
+<h1>Miss Manners</h1>
 Ruleby supports the standard “Miss Manners” rule engine benchmark. This performance test, as described in +Effects of Database Size on Rule System Performance: Five Case Studies+ ["PDF":http://www.sigmod.org/vldb/conf/1991/P287.PDF], uses a depth-first search to determine the alternating seating arrangements of males and females with one common hobby.
 
 **Disclaimer**
