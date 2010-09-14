@@ -14,7 +14,7 @@ The Ruleby inference engine is an implementation of the Rete pattern matching al
 <li>NotNode – this two-input node is similar to the JoinNode class, but checks for facts that are not in working memory.
 <li>TerminalNode – this type of node represents the end of a particular branch of the network. It corresponds to a rule.
 </ul>
-==Conflict Resolution==
+<h2>Conflict Resolution</h2>
 The default conflict resolution strategy employed by Ruleby uses a combination of three mechanisms. The first is LIFO (last in, first out). Each action that is to be fired by the engine is given a priority based on the order in which it was satisfied. The actions that are satisfied last are fired first.
 
 The second mechanism of the resolution strategy is salience. Each rule can be given an explicit priority when it is compiled. This priority is an integer value, and a higher number means that the action will be fired before other rules that were satisfied at the same time (i.e. they were given the same priority in the LIFO resolution strategy).
