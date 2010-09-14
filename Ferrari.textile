@@ -46,9 +46,9 @@ m.status( &condition{ |s| s + ‘my_suffix’ = @some_var } )
 The only requirement is that the block must evaluate to true or false.  The @condition@ method is really just an alias for the ‘lambda’ method in Kernel.  But the developer can shorten this to just the @c@ method if desired (this is demonstrated below).
 
 We can also reference a bound variable:
-<pre>
+<code>
 m.status == binding(:some_var)
-</pre>
+</code>
 In this example, we use the binding method to reference the variable we bound to the @:name@ symbol.  The short hand version of this is:
 <pre>
 m.status == b(:some_var)
