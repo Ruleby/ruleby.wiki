@@ -13,7 +13,7 @@ Yes, "Noel Gomez":http://github.com/noel has helped us setup a "tutorial applica
 Not yet. But as we iron out the details in the engine, this we will become apparent. Here are a few items we are looking forward too:
 
     * Improved error messages in the DSL
-    * The ActiveRule plugin for Rails
+    * The ActiveRule engine for Rails
     * A fully functional demo application of Ruleby
 
 *Ruby is slow, why would I care about a fast rules engine?*<br/>
