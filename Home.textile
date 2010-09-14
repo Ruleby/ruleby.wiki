@@ -14,3 +14,4 @@ If you prefer a journalistic approach, we have a short blog post that gives an "
 * "Download":http://rubyforge.org/frs/?group_id=985
 * "Rubyforge":http://rubyforge.org/projects/ruleby
 * "Users Group":http://groups-beta.google.com/group/ruleby
+* "Ruleby TextMate Bundle":http://github.com/jkutner/ruleby-tmbundle
