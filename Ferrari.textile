@@ -45,4 +45,6 @@ The @:~@ and @:not@ quantifiers are semantically the same.  They are "existentia
 
 The @:exists@ quantifier is an existential quantifier that checks for the existence of something in working memory. With this qualifier, the rule’s action will only execute once regardless of how many facts in working memory match the pattern.
 
+The @:is_a?@ quantifier checks for facts that are of the type specified.  Without this quantifier, only facts with the exact type specified will match the rule.
+
 If no quantifier is specified, the default action is for the rule to execute the right hand side for every fact in working memory that matches the pattern.
