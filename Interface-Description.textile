@@ -40,7 +40,7 @@ end
 When the @match@ method is called now, the output will be:
 <pre>
 Hello World
-Goodbye
+Goodbye world
 </pre>
 Because the fact in working memory was modified by the action in the first rule, the ‘Goodbye’ rule became satisfied. 
 
