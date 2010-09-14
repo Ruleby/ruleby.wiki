@@ -70,11 +70,11 @@ At this time, the only rule attribute that Ruleby supports is @:priority@ (a.k.a
 
 <h2>Quantifiers</h2>
 The class value in the Array (left hand side parameter) can optionally be preceded by a quantifier.  Valid quantifiers are as follows:
-
+<ul>
 <li>:~ 
 <li>:not
 <li>:exists
-
+</ul>
 The @:~@ and @:not@ quantifiers are semantically the same.  They are "existential quantifiers":http://en.wikipedia.org/wiki/Existential_quantification that check for the non existence of a fact in working memory.
 
 The @:exists@ quantifier is an existential quantifier that checks for the existence of something in working memory. With this qualifier, the rule’s action will only execute once regardless of how many facts in working memory match the pattern.
