@@ -1,8 +1,12 @@
 <h3>New Features Coming 0.5</h3>
-* A new external DSL based on the Treetop framework
-* Many improvements to the internal DSL (Ferrari) to make writing rules easier
-* A new "or" construct for rule patterns
+<ul>
+<li>A new external DSL based on the Treetop framework
+<li>Many improvements to the internal DSL (Ferrari) to make writing rules easier
+<li>A new "or" construct for rule patterns
+</ul>
 
 <h3>Bug Fixes Coming in 0.5</h3>
-* The ability to add rules to the engine after facts have been asserted
-* Rule can begin with a @:not@ pattern
+<ul>
+<li>The ability to add rules to the engine after facts have been asserted
+<li>Rule can begin with a @:not@ pattern
+</ul>
