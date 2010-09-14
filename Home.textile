@@ -16,3 +16,4 @@ If you prefer a journalistic approach, we have a short blog post that gives an [
 * "Rubyforge":http://rubyforge.org/projects/ruleby
 * "Users Group":http://groups-beta.google.com/group/ruleby
 * "Ruleby TextMate Bundle":http://github.com/jkutner/ruleby-tmbundle
+* "Ruleby Store Tutorial":http://github.com/noel/Ruleby-Store-Tutorial
