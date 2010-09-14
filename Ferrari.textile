@@ -1,8 +1,8 @@
 Ferrari is one of the syntaxes in The Ruleby DSL. It defines four parameters for the ‘rule’ method:
 <ul>
-<li>An optional Symbol that is a unique identifier for the rule
-<li>An optional Hash that contains rule attributes (such as priority)
-<li>A variable number of Arrays representing patterns (the “left hand side”)
+<li>An optional @Symbol@ that is a unique identifier for the rule
+<li>An optional @Hash@ that contains rule attributes (such as priority)
+<li>A variable number of @Array@ s representing patterns (the “left hand side”)
 <li>A block that will be executed if the rule is satisfied (the “right hand side”)
 </ul>
 The following is an example of a rule using this syntax:
