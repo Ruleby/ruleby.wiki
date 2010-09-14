@@ -6,6 +6,9 @@ The Rete algorithm creates a network of nodes where each node corresponds to a p
 *Who's using Ruleby?*<br/>
 Ruleby is being evaluated for use by IBM and NASA. It is currently deployed on development systems, but has not yet migrated to production.
 
+*Is there an example application that uses Ruleby?*<br/>
+Yes, "Noel Gomez":http://github.com/noel has helped us setup a "tutorial application for Ruleby":http://github.com/noel/Ruleby-Store-Tutorial/tree/master.
+
 *Is there a roadmap?*<br/>
 Not yet. But as we iron out the details in the engine, this we will become apparent. Here are a few items we are looking forward too:
 
