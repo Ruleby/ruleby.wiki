@@ -94,7 +94,7 @@ In the examples show above, there is an implicit @AND@ conditional element betwe
 
 Consider this example of the OR conditional element:
 <pre>
-rule OR([Message, m.message == :FIRST], [Message, m.message == :SECOND]) do |v|
+rule OR ([Message, m.message == :FIRST], [Message, m.message == :SECOND]) do |v|
     puts 'first and second'
 end
 </pre>
