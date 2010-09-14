@@ -31,7 +31,7 @@ In the example above, we could have bound our status value to a variable name. T
 </pre>
 This allows the :s variable to be referenced later on in the rule.
 
-<h2>Conditions<h2>
+<h2>Conditions</h2>
 There are a number of ways to write conditions in Ferrari. The example above is the simplest as it uses the @==@ operator. Ferrari supports the following operators: 
 <ul>
 <li> == and not== 
