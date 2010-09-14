@@ -19,6 +19,6 @@ The default conflict resolution strategy employed by Ruleby uses a combination o
 
 The second mechanism of the resolution strategy is salience. Each rule can be given an explicit priority when it is compiled. This priority is an integer value, and a higher number means that the action will be fired before other rules that were satisfied at the same time (i.e. they were given the same priority in the LIFO resolution strategy).
 
-Finally, Ruleby prioritizes activations based on the recency of the facts each depends on. Each fact in working memory is given a recency value which is based on the order in which it was added to the system. The resolution strategy then prioritizes activations based on the recency of the facts that caused each activation be be added to the agenda.
+Finally, Ruleby prioritizes activations based on the recency of the facts each depends on. Each fact in working memory is given a recency value which is based on the order in which it was added to the system. The resolution strategy then prioritizes activations based on the recency of the facts that caused each activation to be added to the agenda.
 
 These three mechanisms are prioritized in the following order from highest to lowest: LIFO -> Salience -> Recency. So if two activations have the same LIFO priority and salience then they will be sorted by recency.
