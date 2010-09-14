@@ -8,6 +8,7 @@ If you prefer a journalistic approach, we have a short blog post that gives an "
 * [[Interface Description]]
 * [[Technical Description]]
 * [[The Ruleby DSL]]
+* [[Performance Tips]]
 * [[Benchmarks]]
 * [[FAQ]]
 <br/><br/>
