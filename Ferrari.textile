@@ -110,5 +110,7 @@ end
 </pre>
 Because Ruleby supports both the @AND@ and @OR@ conditional elements.  It is possible to nest conditionals inside each other.  For example:
 @rule OR(AND(OR([Message, m.message == :FIRST], [Message, m.message == :SECOND]), [Message, m.message == :THIRD])) do |v|
+
     puts 'first or second, and third'
+
 end@
