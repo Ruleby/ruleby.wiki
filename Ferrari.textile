@@ -1,40 +1,5 @@
-Ferrari is one of the syntaxes in [[The Ruleby DSL]]. It defines four parameters for the 'rule' method:
-# An optional @Symbol@ that is a unique identifier for the rule 
-# An optional @Hash@ that contains rule attributes (such as priority)
-# A variable number of @Arrays@ representing patterns (the “left hand side”)
-# A block that will be executed if the rule is satisfied (the “right hand side”)
-
-The following is an example of a rule using this syntax:
-<pre>
-rule :hello, [Message, :m, method.status == :HELLO] do |context|
-  puts context[:m].message
-end
-</pre>
-This rule defines a pattern that looks for the existence of a @Message@ object with a status property that is equal to @:HELLO@. The block parameter will be executed for each object that this pattern matches.
-
-<h2>The Left Hand Side</h2>
-The most important part of this example is the content of the @Array@ parameter, which represents the left hand side of the rule. Each @Array@ begins with a class type, and is followed by an optional handle for the object (so that it can be referenced in the block). Next, the @Array@ contains any number of conditions that must be true in order for the pattern to match. The example above contains only one condition:
-<pre>
-method.status == :HELLO
-</pre>
-The @method@ keyword is used to identify that we are checking the value of the @status@ method. However, this is the explicit form.  The condition above could be shortened to:
-<pre>
-m.status == :HELLO
-</pre>
-There are several shortcuts like this one in Ruleby.  The reason for having both the long and short versions is give the developer the ability to make the condition more human readable.
-
-<h3>Bindings</h3>
-In the example above, we could have bound our @status@ value to a variable name.  To do this we create a Hash with our condition as the key, and the variable name as the value:
-<pre>
-{ m.status == :HELLO => :s }
-</pre>
-This allows the @:s@ variable to be referenced later on in the rule.
-
-<h3>Conditions</h3>
-There are a number of ways to write conditions in Ferrari.  The example above is the simplest as it uses the @==@ operator.  Ferrari supports the following operators:
-* @==@ and @not==@
-* @<@ and @<=@
-* @>@ and @>=@
+<li>@>@ and @>=@
+</ul>
 
 The @not==@ operator is necessary because overriding the @!=@ operator in Ruby is not allowed.  All of these are operators are 'shortcuts' for conditions. If we have a condition that is more complicated, we can pass a block parameter.
 <pre>
@@ -74,6 +39,7 @@ The class value in the Array (left hand side parameter) can optionally be preced
 <li>:~ 
 <li>:not
 <li>:exists
+<li>:is_a?
 </ul>
 The @:~@ and @:not@ quantifiers are semantically the same.  They are "existential quantifiers":http://en.wikipedia.org/wiki/Existential_quantification that check for the non existence of a fact in working memory.
 
