@@ -4,26 +4,25 @@ First, make sure you have Ruby installed.
 
 ==Installing the Gem==
 Download the Ruleby Gem from RubyForge, and install the Gem with the following command
-
-bc. gem install ruleby
-
+<pre>
+gem install ruleby
+</pre>
 ==Downloading the Source==
 Install an Git, and enter the following command
-
-bc. git clone git://github.com/mattup/ruleby.git
-
+<pre>
+git clone git://github.com/mattup/ruleby.git
+</pre>
 Change directories to 'examples'
-{{{
+<pre>
 cd ruleby
 cd examples
-}}}
+</pre>
 Execute the Hello World example
-
-bc. ruby example_hello.rb
-
+<pre>
+ruby example_hello.rb
+</pre>
 You should see the following output
-
-{{{
+<pre>
 Hello World
 Goodbye World
-}}}
+</pre>
