@@ -10,6 +10,7 @@ If you prefer a journalistic approach, we have a short blog post that gives an "
 * [[The Ruleby DSL]]
 * [[Benchmarks]]
 * [[FAQ]]
+* [[Roadmap]]
 <br/><br/>
 * "Download":http://rubyforge.org/frs/?group_id=985
 * "Rubyforge":http://rubyforge.org/projects/ruleby
