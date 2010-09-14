@@ -10,7 +10,7 @@ gem install ruleby
 ==Downloading the Source==
 Install an Git, and enter the following command
 <pre>
-git clone git://github.com/mattup/ruleby.git
+git clone git://github.com/codeaspects/ruleby.git
 </pre>
 Change directories to 'examples'
 <pre>
