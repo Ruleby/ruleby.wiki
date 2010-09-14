@@ -11,7 +11,7 @@ rule :hello, [Message, :m, method.status == :HELLO] do |context|
   puts context[:m].message
 end
 </pre>
-This rule defines a pattern that looks for the existence of a Message object with a status property that is equal to :HELLO. The block parameter will be executed for each object that this pattern matches.
+This rule defines a pattern that looks for the existence of a Message object with a status property that is equal to @:HELLO@. The block parameter will be executed for each object that this pattern matches.
 
 <h2>The Left Hand Side</h2>
 The most important part of this example is the content of the Array parameter, which represents the left hand side of the rule. Each Array begins with a class type, and is followed by an optional handle for the object (so that it can be referenced in the block). Next, the Array contains any number of conditions that must be true in order for the pattern to match. The example above contains only one condition:
