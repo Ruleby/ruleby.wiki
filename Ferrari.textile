@@ -95,19 +95,28 @@ In the examples show above, there is an implicit @AND@ conditional element betwe
 Consider this example of the OR conditional element:
 <pre>
 rule OR ([Message, m.message == :FIRST], [Message, m.message == :SECOND]) do |v|
-    puts 'first and second'
+    puts 'first or second'
 end
 </pre>
 If only @Message(:FIRST)@ is in working memory, this rule will be fired once.  The same goes if on @Message(:SECOND)@ is in working memory.  But if both @Message(:FIRST)@ and @Message(:SECOND)@ are in working memory, the rule with the @OR@ conditional element will be fired twice.  This is because the rule above is equivalent to the following two rules:
 <pre>
 rule [Message, m.message == :FIRST] do |v|
-    puts 'first and second'
+    puts 'first or second'
 end
 
 rule [Message, m.message == :SECOND] do |v|
-    puts 'first and second'
+    puts 'first or second'
 end
 </pre>
+If you only want the rule to fire once, a common idiom is to retract the facts from working memory in the LHS:
+<pre>
+rule OR ([Message, :m, m.message == :FIRST], [Message, :m, m.message == :SECOND]) do |v|
+    puts 'first or second'
+    retract v[:m]
+end
+</pre>
+Note in the example above that both @Message(:FIRST)@ and @Message(:SECOND)@ are bound to the name @:m@.  Ruleby provides this ability to do conditional binding.  But there is no guarantee as to which pattern was matched.
+
 Because Ruleby supports both the @AND@ and @OR@ conditional elements.  It is possible to nest conditionals inside each other.  For example:
 <pre>
 rule OR (AND (OR ([Message, m.message == :FIRST], [Message, m.message == :SECOND]), [Message, m.message == :THIRD])) do |v|
