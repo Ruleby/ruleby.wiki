@@ -1,1 +1,16 @@
-Welcome to the ruleby wiki!
+Ruleby is a rule engine written in the Ruby language. It is a system for executing a set of IF-THEN statements known as production rules. These rules are matched to objects using the forward chaining Rete algorithm.  Ruleby provides an internal Domain Specific Language (DSL) for building the productions that make up a Ruleby program. 
+
+If you are just getting started, take a look at the [[Quick Start]] and [[Interface Description]]. If you are knowledgeable about the Rete algorithm, take a look at our [[Technical Description]].
+
+If you prefer a journalistic approach, we have a short blog post that gives an "Introduction to Ruleby":http://codeaspects.com/blog/1. Or you can just find the answers to some of your questions and learn who is using Ruleby in our [[FAQ]]. 
+
+* [[Quick Start]]
+* [[Interface Description]]
+* [[Technical Description]]
+* [[The Ruleby DSL]]
+* [[Benchmarks]]
+* [[FAQ]]
+<br/><br/>
+* "Download":http://rubyforge.org/frs/?group_id=985
+* "Rubyforge":http://rubyforge.org/projects/ruleby
+* "Users Group":http://groups-beta.google.com/group/ruleby
