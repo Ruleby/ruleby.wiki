@@ -99,18 +99,7 @@ rule OR([Message, m.message == :FIRST], [Message, m.message == :SECOND]) do |v|
 end
 </pre>
 If only @Message(:FIRST)@ is in working memory, this rule will be fired once.  The same goes if on @Message(:SECOND)@ is in working memory.  But if both @Message(:FIRST)@ and @Message(:SECOND)@ are in working memory, the rule with the @OR@ conditional element will be fired twice.  This is because the rule above is equivalent to the following two rules:
-<pre>
-rule [Message, m.message == :FIRST] do |v|
-    puts 'first and second'
-end
-
-rule [Message, m.message == :SECOND] do |v|
-    puts 'first and second'
-end
-</pre>
+@rule [Message, m.message == :FIRST]@
+@rule [Message, m.message == :SECOND]@
 Because Ruleby supports both the @AND@ and @OR@ conditional elements.  It is possible to nest conditionals inside each other.  For example:
-@rule OR(AND(OR([Message, m.message == :FIRST], [Message, m.message == :SECOND]), [Message, m.message == :THIRD])) do |v|
-
-    puts 'first or second, and third'
-
-end@
+@rule OR(AND(OR([Message, m.message == :FIRST], [Message, m.message == :SECOND]), [Message, m.message == :THIRD]))@
