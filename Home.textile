@@ -12,8 +12,8 @@ If you prefer a journalistic approach, we have a short blog post that gives an [
 * [[FAQ]]
 * [[Roadmap]]
 <br/><br/>
-* "Download (Gemcutter)":http://gemcutter.org/gems/ruleby
-* "Rubyforge (old SVN repo)":http://rubyforge.org/projects/ruleby
+* "Download [Gemcutter]":http://gemcutter.org/gems/ruleby
+* "Rubyforge [old SVN repo]":http://rubyforge.org/projects/ruleby
 * "Users Group":http://groups-beta.google.com/group/ruleby
 * "Ruleby TextMate Bundle":http://github.com/jkutner/ruleby-tmbundle
 * "Ruleby Store Tutorial":http://github.com/noel/Ruleby-Store-Tutorial
