@@ -73,6 +73,7 @@ The @:is_a?@ quantifier checks for facts that are of the type specified.  Withou
 
 If no quantifier is specified, the default action is for the rule to execute the right hand side for every fact in working memory that matches the pattern.
 
+<a name="cond_elem"/>
 <h2>Conditional Elements</h2>
 In the examples show above, there is an implicit @AND@ conditional element between the patterns.  A rule will not be fired unless all the patterns are true.  Ruleby also provides the capability of specifying both an explicit @AND@ conditional element and an explicit @OR@ conditional element on the LHS.
 
