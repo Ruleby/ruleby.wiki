@@ -71,7 +71,7 @@ The @Hash@ that contains the rule attributes typically looks something like the 
 </pre>
 At this time, the only rule attribute that Ruleby supports is @:priority@ (a.k.a. 'salience').
 
-Rule with large priority bigger number runs first.
+Rule with larger priority number runs first.
 
 <h2>Quantifiers</h2>
 The class value in the Array (left hand side parameter) can optionally be preceded by a quantifier.  Valid quantifiers are as follows:
