@@ -6,11 +6,9 @@ Ferrari is one of the syntaxes in The Ruleby DSL. It defines four parameters for
 <li>A block that will be executed if the rule is satisfied (the “right hand side”)
 </ul>
 The following is an example of a rule using this syntax:
-<pre>
-rule :hello, [Message, :m, method.status == :HELLO] do |context|
+<pre>rule :hello, [Message, :m, method.status == :HELLO] do |context|
   puts context[:m].message
-end
-</pre>
+end</pre>
 This rule defines a pattern that looks for the existence of a Message object with a status property that is equal to @:HELLO@. The block parameter will be executed for each object that this pattern matches.
 
 <h2>The Left Hand Side</h2>
@@ -112,8 +110,6 @@ end</pre>
 Note in the example above that both @Message(:FIRST)@ and @Message(:SECOND)@ are bound to the name @:m@.  Ruleby provides this ability to do conditional binding.  But there is no guarantee as to which pattern was matched.
 
 Because Ruleby supports both the @AND@ and @OR@ conditional elements.  It is possible to nest conditionals inside each other.  For example:
-<pre>
-rule OR (AND (OR ([Message, m.message == :FIRST], [Message, m.message == :SECOND]), [Message, m.message == :THIRD])) do |v|
+<pre>rule OR (AND (OR ([Message, m.message == :FIRST], [Message, m.message == :SECOND]), [Message, m.message == :THIRD])) do |v|
     puts 'first or second, and third'
-end
-</pre>
+end</pre>
