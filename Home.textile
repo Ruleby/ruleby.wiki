@@ -2,7 +2,7 @@ Ruleby is a rule engine written in the Ruby language. It is a system for executi
 
 If you are just getting started, take a look at the [[Quick Start]] and [[Interface Description]]. If you are knowledgeable about the Rete algorithm, take a look at our [[Technical Description]].
 
-If you prefer a journalistic approach, we have a short blog post that gives an "Introduction to Ruleby":http://codeaspects.com/blog/1. Or you can just find the answers to some of your questions and learn who is using Ruleby in our [[FAQ]]. 
+If you prefer a journalistic approach, we have a short blog post that gives an [[Introduction to Ruleby]]. Or you can just find the answers to some of your questions and learn who is using Ruleby in our [[FAQ]]. 
 
 * [[Quick Start]]
 * [[Interface Description]]
