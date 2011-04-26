@@ -18,7 +18,6 @@ Execute the Hello World example
 <pre>ruby hello.rb
 </pre>
 You should see the following output
-<pre>
-Hello World
+<pre>Hello World
 Goodbye World
 </pre>
