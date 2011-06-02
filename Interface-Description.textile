@@ -2,7 +2,7 @@ Ruleby provides a pure Ruby Domain Specific Language (DSL) for defining rules, a
 
 The following figure is an example of a Ruleby rule.
 <pre>
-rule [m.status == :HELLO] do |v|
+rule [Message, :m, m.status == :HELLO] do |v|
   puts v[:m].message
 end
 </pre>
@@ -26,14 +26,14 @@ Hello World
 </pre>
 Now let us add some more actions to our rule and introduce a second rule to our rulebook:
 <pre>
-rule [m.status == :HELLO] do |v|
+rule [Message, :m, m.status == :HELLO] do |v|
   puts v[:m].message
   v[:m].message = "Goodbye world"
   v[:m].status = :GOODBYE
   modify v[:m]
 end
 
-rule [m.status == :GOODBYE] do |v| 
+rule [essage, :m, m.status == :GOODBYE] do |v| 
   puts v[:m].message 
 end    
 </pre>
