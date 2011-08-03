@@ -43,7 +43,8 @@ In this example, we use the binding method to reference the variable we bound to
 <pre>m.status == b(:some_var)</pre>
 Or we can do both:
 <pre>m.status( :some_var, &c{ |s,v| v == s + 'my_suffix' } )</pre>
-=The Right Hand Side=
+
+<h2>The Right Hand Side</h2>
 The block parameter to the rule method is less complicated that the left hand side.  It is simply a block of Ruby code that will be executed each time the rule is matched.  This block has two parameters:
 # engine – a handle to the Engine object (used for asserting and retracting facts)
 # context – a Hash of bound variables that can be used in the block.
