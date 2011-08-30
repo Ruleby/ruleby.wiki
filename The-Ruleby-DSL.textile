@@ -1,6 +1,6 @@
 All rules in Ruleby are created using the 'rule' method.  This method is dynamic in that the arguments it takes can vary.  It accepts three different syntaxes, and will detect which is being used when it is invoked.
 
-The is only one supported Ruleby syntax (and one deprecated syntax):
+There is only one supported Ruleby syntax (and one deprecated syntax):
 * [[Ferrari]] (Array based)
 * [[Le Tigre]] (String based) DEPRECATED
 
