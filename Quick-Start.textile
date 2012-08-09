@@ -9,7 +9,7 @@ Download the Ruleby Gem from RubyForge, and install the Gem with the following c
 You may want to use "RVM":https://rvm.beginrescueend.com/ and create a gemset if you are just playing about and install the ruleby gem in there.
 ==Downloading the Source==
 Install an Git, and enter the following command
-<pre>git clone git://github.com/CodeAspects/ruleby.git
+<pre>git clone git://github.com/Codalytics/ruleby.git
 </pre>
 Change directories to 'examples'
 <pre>cd ruleby/examples
