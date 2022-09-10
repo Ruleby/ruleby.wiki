@@ -33,7 +33,7 @@ There are a number of ways to write conditions in Ferrari. The example above is 
 
 The @not==@ operator is necessary because overriding the @!=@ operator in Ruby is not allowed. All of these are operators are ‘shortcuts’ for conditions. If we have a condition that is more complicated, we can pass a block parameter.
 
-@m.status( &condition{ |s| s + ‘my_suffix’ = @some_var } )@
+@m.status( &condition{ |s| s + ‘my_suffix’ == @some_var } )@
 
 The only requirement is that the block must evaluate to true or false.  The @condition@ method is really just an alias for the ‘lambda’ method in Kernel.  But the developer can shorten this to just the @c@ method if desired (this is demonstrated below).
 
